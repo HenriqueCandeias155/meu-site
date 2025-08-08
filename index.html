@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=>, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body {
+        margin:0;
+        padding:0;
+        background-color: rgb(251, 251, 251);
+        color: rgb(0, 0, 0);
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    header {
+        background-color: blueviolet;
+        color: rgb(0, 0, 0);
+        text-align: center;
+        padding-bottom: 20px;
+        padding-top: 20px;
+    }
+    header h1{
+        font-size: 50px;
+        margin-bottom: 40px;
+        font-family: 40px;
+    }
+    header p {
+        font-size: 30px;
+
+    }
+    main{
+        border: 3px solid rgb(255, 255, 255);
+        padding-top: 20px;
+        
+    }
+    section{
+        background-color:gainsboro ;
+        padding: 20px;
+        border-radius: 10px;
+        border: 1px solid;
+        margin-bottom: 15px;
+
+    }
+
+    section h2{
+        color: blueviolet;
+    }
+
+        .buttons {
+            text-align: right;
+
+
+        }
+        .buttons-visualizacao{
+            font-size: 20px;
+            color: blueviolet;
+            margin-top: 10px;
+            margin-bottom: 10px;
+            margin-left: 10px;
+        }
+
+        .modo_grade{
+            padding-top: 20px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+            width: 100px;
+        }
+        .modo_grade section {
+            width: 350px;
+
+        }
+        
+    img {
+    width: 400px;   
+    height: 400px;  
+    object-fit: cover; 
+    
+}
+
+</style>
+
+<body>
+    <header>
+        <h1>
+            Bem vindo a minha pagina
+        </h1>
+        <p>
+           Aluno do ensino tecnico
+        </p>
+    </header>
+    <div class="buttons">
+        <button class="buttons-visualizacao"onclick="mudargrade()">Visualizacao grade</button>
+        <button class="buttons-visualizacao" onclick="mudarlista()">Visualizacao em lista</button>
+      
+    </div>
+
+
+    <main id="principal">
+        <section>
+            <h2>
+                Minhas Habilidades
+            </h2>
+            <ul>
+                <li>Logica de programacao</li>
+                <a href="https://www.youtube.com/watch?v=sj0p9O85AIg&list=PL2Fdisxwzt_cajoGVWTx44wM6Ht09QJ3A" target="_blank">video sobre html</a>
+                <img src="video.png" alt="video">
+                <li>Trabalho em equipe</li>
+                <li>IOT</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>
+                Cursos
+            </h2>
+            <ul>
+                <a href="https://ebaconline.com.br/cursos?utm_source=google&utm_medium=cpc&utm_campaign=course_0_all_google_perf-max_all_conversions_purchase-4&utm_content=c_22382917420%7Cadg_%7Cad_%7Cph_%7Ckey_%7Cdev_c%7Cpst_%7Crgnid_9100454%7Cplacement_&gad_source=1&gad_campaignid=22382919589&gbraid=0AAAAAClW61BIjUALgHkoPvtawj3qJZAVY&gclid=Cj0KCQjwndHEBhDVARIsAGh0g3AhqtftKzxGDFJidoar3vZjK5J2Z_BWt85pWe1TT4ZlQZ-qbcY8wPIaAsgOEALw_wcB" target="_blank">curso gratis de logica</a>
+                <img src="curso.png" alt="curso"> 
+                <li>Rede com IOT</li>
+                <li>Sistemas Operacionais</li>
+                <li>Levantamento de Requisitos</li>
+            </ul>
+        </section>
+
+          <section>
+            <h2>
+               Hobbies
+            </h2>
+            <ul>
+            
+                <a href="https://www.3dtuning.com/en-US/" target="_blank">Site de caminhonete</a> <br>
+                <img src="caminhonete.png" alt="RAM"> <br>
+                <li>Caçar</li>
+                <li>Churrasco</li>
+                <li>Mexer com boi</li>
+            </ul>
+
+            
+        </section>
+        <section>
+            <h2>
+                Contatos
+            </h2>
+            <ul>
+                <li>E-maill: henriquecandeias13@gmail.com</li>
+                <li>
+                    <a href="https://Linkdin.com" target="_blank">linkedin</a>
+                
+            
+            </ul>
+        </section>
+
+          
+
+        <footer>
+            &copy; 2025 Henrique. Todos os direitos reservados.
+        </footer>
+    </main>
+
+</body>
+<script>
+        function mudargrade() {
+            const principal = document.getElementById('principal')
+            principal.classList.add('modo_grade')
+        }
+        function mudarlista(){
+            const principal = document.getElementById('principal')
+            principal.classList.remove('modo_grade')
+        }
+</script>
+</html>
